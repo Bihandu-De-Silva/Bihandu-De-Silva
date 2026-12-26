@@ -1,8 +1,18 @@
+## Profile snapshot
+
+<div align="center">
+
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=bihandu-de-silva"><img src="https://www.gitskins.com/api/section/hero?username=bihandu-de-silva&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F39521859%3Fu%3D9ffb97d8db6063317c77e9cf6dfa6051c541db6c%26v%3D4" alt="bihandu-de-silva hero visual" /></a>
+</p>
+
+<p><b>**Data Science & AI · Software Design at TH Aschaffenburg · Frankfurt Rhine-Main, Germany**</b></p>
+
+</div>
+
+## About
+
 # Hi, I'm Juwan
-
-**Data Science & AI · Software Design at TH Aschaffenburg · Frankfurt Rhine-Main, Germany**
-
-## About me
 
 Software Design student at TH Aschaffenburg specializing in **data science, analytics, and AI** with a bias for taking ideas all the way from messy raw data and trained models to tools people can actually use.
 
@@ -14,38 +24,32 @@ I spend my time building practical systems with Python, SQL, Java, LightGBM, Fas
 
 * **Internship Radar:** A 20–26 week *Pflichtpraktikum* starting **February 2027** (English or German) across data science/AI, backend/software engineering, or DevOps/security.
 
-## Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00)
-![SQL](https://img.shields.io/badge/SQL-4479A1)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
+## Core toolkit
 
-<!-- ## Featured projects
-Hidden for now. To show it, delete the first and last comment markers and these two note lines.
-Two or three projects, strongest first, real numbers only; the Unity game moves here once it has a repo or a playable build.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=bihandu-de-silva&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F39521859%3Fu%3D9ffb97d8db6063317c77e9cf6dfa6051c541db6c%26v%3D4" alt="bihandu-de-silva stack visual" />
+</p>
 
-### [{{Project name}}](https://github.com/{{username}}/{{repo-name}})
-{{What it does and who it's for, in one sentence.}} {{What came out of it, ideally with a number: accuracy, dataset size, users.}}
+## Selected work
 
-`{{Tool}}` `{{Tool}}` `{{Tool}}` · {{✅ Done / 🚧 In progress}} · [Live demo]({{demo-link}})
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=bihandu-de-silva&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F39521859%3Fu%3D9ffb97d8db6063317c77e9cf6dfa6051c541db6c%26v%3D4" alt="bihandu-de-silva projects visual" />
+</p>
 
-### [{{Project name}}](https://github.com/{{username}}/{{repo-name}})
-{{What it does and who it's for, in one sentence.}} {{What came out of it, ideally with a number.}}
+## Let’s connect
 
-`{{Tool}}` `{{Tool}}` `{{Tool}}` · {{✅ Done / 🚧 In progress}}
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=bihandu-de-silva&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F39521859%3Fu%3D9ffb97d8db6063317c77e9cf6dfa6051c541db6c%26v%3D4" alt="bihandu-de-silva social visual" />
+</p>
 
-### [{{Project name}}](https://github.com/{{username}}/{{repo-name}})
-{{What it does and who it's for, in one sentence.}} {{What came out of it.}}
+<a href="https://github.com/bihandu-de-silva">GitHub</a>
 
-`{{Tool}}` `{{Tool}}` `{{Tool}}` · {{✅ Done / 🚧 In progress}} -->
+## Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=bihandu-de-silva&theme=satan" alt="bihandu-de-silva contribution activity" />
+</p>
 
 ## Currently
 
@@ -62,5 +66,7 @@ Two or three projects, strongest first, real numbers only; the Unity game moves 
 - Pushing my **German** past A2 toward B1, while trying to keep my models well-calibrated and my surf balance intact.
 
 ## Let's connect
-
+<p align="center"><sub>Juwan Bihandu De Silva </p>
 [LinkedIn](https://www.linkedin.com/in/juwan-desilva) · [Kaggle](https://www.kaggle.com/juwanbihandudesilva)
+
+
