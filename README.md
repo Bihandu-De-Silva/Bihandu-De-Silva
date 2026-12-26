@@ -39,9 +39,7 @@ I spend my time building practical systems with Python, SQL, Java, LightGBM, Fas
 
 ## Let’s connect
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=bihandu-de-silva&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F39521859%3Fu%3D9ffb97d8db6063317c77e9cf6dfa6051c541db6c%26v%3D4" alt="bihandu-de-silva social visual" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/juwan-desilva) · [Kaggle](https://www.kaggle.com/juwanbihandudesilva)
 
 <a href="https://github.com/bihandu-de-silva">GitHub</a>
 
@@ -65,8 +63,8 @@ I spend my time building practical systems with Python, SQL, Java, LightGBM, Fas
 - **IT Security** and **Entrepreneurship** (via the ZENTRIA supplementary programme) alongside my Software Design degree at TH Aschaffenburg.
 - Pushing my **German** past A2 toward B1, while trying to keep my models well-calibrated and my surf balance intact.
 
-## Let's connect
-<p align="center"><sub>Juwan Bihandu De Silva </p>
-[LinkedIn](https://www.linkedin.com/in/juwan-desilva) · [Kaggle](https://www.kaggle.com/juwanbihandudesilva)
+
+
+
 
 
