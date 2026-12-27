@@ -1,64 +1,66 @@
-## Profile snapshot
-
-<div align="center">
-
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=bihandu-de-silva"><img src="https://www.gitskins.com/api/section/hero?username=bihandu-de-silva&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F39521859%3Fu%3D9ffb97d8db6063317c77e9cf6dfa6051c541db6c%26v%3D4" alt="bihandu-de-silva hero visual" /></a>
-</p>
-
-<p><b>Data Science & AI · Software Design at TH Aschaffenburg · Frankfurt Rhine-Main, Germany</b></p>
-
-</div>
-
 # Hi, I'm Juwan
-
-Software Design student at TH Aschaffenburg specializing in **data science, analytics, and AI** with a bias for taking ideas all the way from messy raw data and trained models to tools people can actually use.
-
-I spend my time building practical systems with Python, SQL, Java, LightGBM, FastAPI, Docker, and CI/CD, with a strong interest in responsible AI and AI policy—fair, explainable models and the guardrails around them, such as the EU AI Act.
-
-* **Currently building: Glassbox Credit**, an EU AI Act-aligned, explainable credit-scoring system complete with bias audits, counterfactuals, and bilingual (EN/DE) decision letters.
-
-* **Off the keyboard:** Reading philosophy, paddling or rowing when the water cooperates, and indulging in good movies.
-
-* **Internship Radar:** A 20–26 week *Pflichtpraktikum* starting **February 2027** (English or German) across data science/AI, backend/software engineering, or DevOps/security.
-
-
-## Core toolkit
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=bihandu-de-silva&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F39521859%3Fu%3D9ffb97d8db6063317c77e9cf6dfa6051c541db6c%26v%3D4" alt="bihandu-de-silva stack visual" />
+ 
+I study Software Design at TH Aschaffenburg, near Frankfurt, and specialise in data science and AI.
+ 
+A good film can be in a language you don't speak and still make sense, because somebody wrote the subtitles. A model that decides about your loan usually gives you a number and no subtitles at all. That gap is what I like working on most.
+ 
+**I'm looking for a 20–26 week internship (*Pflichtpraktikum*) from February 2027**, in English or German: data science and AI, backend and software engineering, or DevOps and security. [Message me on LinkedIn](https://www.linkedin.com/in/juwan-desilva).
+ 
+## Now showing
+ 
+<a href="https://github.com/Bihandu-De-Silva/Glassbox"></a>
+ 
+### [Glassbox Credit](https://github.com/Bihandu-De-Silva/Glassbox)
+ 
+A credit-decision system designed around the EU AI Act's rules for high-risk AI. It can approve a loan by itself, but it can only *propose* a decline. A person has to make that call, and the database rejects any decline without a reviewer.
+ 
+- **Running today:** apply in the browser in English or German, get scored by a calibrated LightGBM model, and have the decision written to a tamper-evident audit log. One command, `make demo`, starts it all on synthetic data.
+- **Next scenes:** real data, reasons and counterfactuals, a bias audit, and decision letters in both languages.
+ 
+Python, LightGBM, FastAPI, SQLAlchemy, Streamlit
+ 
+<br>
+ 
+<a href="https://github.com/Shehan121/rove"></a>
+ 
+### [Rove](https://github.com/Shehan121/rove)
+ 
+A travel agent with trust issues. It plans your trip, puts every site through four checks before sharing your details, and repairs the plan when your flight is late. One of the demo hotels is dishonest on purpose.
+ 
+I'm making it with [Shehan](https://github.com/Shehan121) for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/). I set up the backend and its tests, the storage for trips and offers, and the part that reads and checks the demo sites' real pages. **[Try the demo](https://shehan121.github.io/rove/)**
+ 
+JavaScript, Node.js, GitHub Actions
+ 
+<br>
+ 
+## Credits
+ 
+| Role | Played by |
+|--:|:--|
+| Lead | Python |
+| Supporting cast | SQL, Java, JavaScript, C# |
+| Models | LightGBM, scikit-learn, pandas |
+| Stage and sets | FastAPI, Streamlit, Node.js, Unity |
+| Stunts and safety | pytest, Docker, GitHub Actions |
+| Early shorts | [Better Sleep](https://github.com/Bihandu-De-Silva/Better-Sleep), [To-Do](https://github.com/Bihandu-De-Silva/To-Do-App), [Weather](https://github.com/Bihandu-De-Silva/Weather-App) |
+ 
+## Between takes
+ 
+- **Down a rabbit hole:** how content farms and clickbait are changing journalism, and who still gets trusted afterwards.
+- **Playing with:** TouchDesigner and Processing, for generative art and real-time visuals.
+- **Studying:** IT Security, and Entrepreneurship through the ZENTRIA programme.
+- **Rehearsing:** *mein Deutsch*. A2 is in the can, B1 is in production.
+- **Off set:** philosophy books, good films, and anything that floats. I row, I paddle, and I surf with roughly 60% confidence, which I consider well calibrated.
+ 
+## Join the crew
+ 
+If you want your models to come with subtitles too, I'd like to hear from you.
+ 
+<p>
+  <a href="https://www.linkedin.com/in/juwan-desilva"><img src="assets/linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/juwanbihandudesilva"><img src="assets/kaggle.svg" height="44" alt="Kaggle"></a>
+  <a href="https://devpost.com/Bihandu-De-Silva"><img src="assets/devpost.svg" height="44" alt="Devpost"></a>
 </p>
-
-## Selected work
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=bihandu-de-silva&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F39521859%3Fu%3D9ffb97d8db6063317c77e9cf6dfa6051c541db6c%26v%3D4" alt="bihandu-de-silva projects visual" />
-</p>
-
-## Let’s connect
-
-[LinkedIn](https://www.linkedin.com/in/juwan-desilva) · [Kaggle](https://www.kaggle.com/juwanbihandudesilva)
-
-## Activity
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=bihandu-de-silva&theme=satan" alt="bihandu-de-silva contribution activity" />
-</p>
-
-## Currently
-
-### Building
-- **Glassbox Credit**, an EU AI Act-aligned, explainable credit-scoring system complete with bias audits, counterfactuals, and bilingual (EN/DE) decision letters.
-- **Mirevalley**, a 2D educational game for social change, built in Unity as part of a university software project.
-
-### Exploring
-- How **content farms and clickbait** are changing journalism, and what that means for trust, incentives, and information quality.
-- **Creative coding** with TouchDesigner and Processing: generative art and real-time visuals.
-
-### Learning
-- **IT Security** and **Entrepreneurship** (via the ZENTRIA supplementary programme) alongside my Software Design degree at TH Aschaffenburg.
-- Pushing my **German** past A2 toward B1, while trying to keep my models well-calibrated and my surf balance intact.
-
 
 
 
